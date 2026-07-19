@@ -2,7 +2,7 @@
 
 This repository contains the official implementation of the paper "FMM-Agent: Evolving Feature Meta-Models for Industrial Imbalanced Scenarios via LLMs," published in Frontiers of Engineering Management (ESCI, CAS Q1, Top Journal, JCR Q1, Impact Factor: 9.8). It has been made publicly available as a reference for researchers interested in this work.
 
-I should note that FMM-Agent leverages LLMs primarily for feature evolution and feature engineering tasks, rather than constituting a full-fledged agent system as I would pursuit. As my research interests have shifted toward AI agents and intelligent software systems, this project will not receive further updates.
+I should note that FMM-Agent leverages LLMs primarily for feature evolution and feature engineering tasks, rather than constituting a full-fledged agent system as I would pursue. As my research interests have shifted toward AI agents and intelligent software systems, this project will not receive further updates.
 
 Nevertheless, if you are working on data classification problems, the FMM framework provided here may still serve as a useful starting point. Each module can be independently optimized or extended, and I believe there is room for solid research contributions in these directions, particularly for those pursuing degree requirements.
 
